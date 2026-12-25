@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.1. The previous release, AgentTick 2.1.0, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.0/PRIVACY.md).
+This notice covers AgentTick 2.1.2. The previous release, AgentTick 2.1.1, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.1/PRIVACY.md).
 
 ## Data the app reads
 
@@ -12,7 +12,7 @@ Pausing Claude quota sync stops new reads and prevents the status-line helper fr
 
 ## Data the app stores
 
-AgentTick automatically detects the separately installed Google Antigravity CLI, which supplies quota with `agy usage --json` and manages its own Google sign-in. You can pause sync under Settings → Services → Antigravity → Manage. AgentTick retains only model-group labels, reported percentages, reset times, and the latest successful refresh. It also extracts the documented `plan_tier` field with a session-only CLI configuration and keeps the verified label in memory. The session sends no prompt and the app does not keep its terminal output or the other status fields. The last normalized snapshot remains in local preferences when sync is paused.
+AgentTick automatically detects the separately installed Google Antigravity CLI, which supplies quota with `agy usage --json` and manages its own Google sign-in. You can pause sync under Settings → Services → Antigravity → Manage. The host saves model-group labels, reported percentages, reset times and the latest successful refresh in local preferences, including while sync is paused. It reads the documented `plan_tier` field with a session-only CLI configuration. The session sends no prompt and the app does not keep its terminal output or the other status fields. The host holds recognized plan names in memory and includes them in the widget snapshot, which the extension caches locally.
 
 Codex membership labels come from the quota response. For Claude Desktop, the app compares the sample’s organization with the local profile in `~/.claude.json` and shows an available plan only when the organizations match and the profile is less than seven days old. The status-line input carries no plan. Account identifiers are compared in memory only.
 
@@ -49,7 +49,7 @@ On macOS 14+, native widgets ask the running menu-bar app for normalized data ov
 
 The locally installed Codex component may communicate with OpenAI using the account already configured on the Mac in order to return current usage data. That communication is governed by the user's OpenAI agreement and settings.
 
-The locally installed Antigravity CLI may communicate with Google when querying quota. AgentTick shares only normalized model quota data with its local widget extension.
+The locally installed Antigravity CLI may communicate with Google when querying quota. AgentTick shares normalized model quota data and a recognized plan name with its local widget extension.
 
 AgentTick reads Claude quota entirely on the Mac. Claude Desktop records usage at its own cadence and omits reset times. Eligible Claude Code sessions may include percentages and reset times after their first API response. The helper writes only the observation time and available quota fields to `~/Library/Application Support/AgentTick/claude-statusline.json` with owner-only permissions. Users can remove the file after disconnecting the helper. Details of the upstream fields are in [Claude Code’s status-line documentation](https://code.claude.com/docs/en/statusline).
 

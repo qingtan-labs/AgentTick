@@ -4,13 +4,17 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.1 for macOS
+## Download 2.1.2 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
 
-Open the DMG and drag AgentTick into Applications. **Upgrading from 2.1.0 or earlier requires one manual download.** Quit the old app, then replace your existing copy. Settings are preserved and future in-app update checks will use the new address. This build is ad-hoc signed and has not been notarized by Apple. Verify the download and its checksum before opening.
+The menu and large widget now group Antigravity’s five-hour and weekly limits by Gemini and Claude / GPT. Each period has its own countdown when Google provides a reset time. The menu and medium and large widgets also show recognized plans such as Google AI Pro.
+
+On 2.1.1, check for updates in Settings. **Upgrading from 2.1.0 or earlier requires one manual download.** Quit the old app, open the DMG and drag AgentTick into Applications to replace your existing copy. Your settings carry over.
+
+This build is ad-hoc signed and has not been notarized by Apple. Verify the download and its checksum before opening.
 
 This repository hosts documentation and downloads. Use the DMG or ZIP listed above to install the app. GitHub’s automatic “Source code” archives contain documentation only.
 

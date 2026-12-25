@@ -1,5 +1,31 @@
 # Changelog
 
+## [AgentTick 2.1.2](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.2)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/SHA256SUMS)
+
+### Antigravity 额度与重置时间
+
+- 下拉菜单和中、大号额度组件会显示 Google 官方 CLI 识别到的套餐，例如 Google AI Pro。
+- 下拉菜单和大号组件按 Gemini 和 Claude / GPT 分组。两个周期都有数据时，左边是 5 小时额度，右边是 7 天额度。
+- 即使余量为 100%，只要 Google 返回重置时间，对应周期就会显示倒计时。若同组两个周期都缺少时间，只提示一次，仍可查看各自的余量。
+
+**升级方式**　2.1.1 用户可在「设置 → 更新与关于」中检查更新。使用 2.1.0 或更早版本时，请先退出应用，再手动下载安装并替换原有应用。原有设置会保留。
+
+构建 75 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 或更高版本。应用采用临时签名，未经 Apple 公证，首次打开前请核对下载来源和校验值。
+
+### Antigravity quotas and reset times
+
+- The menu and medium and large quota widgets show your plan, such as Google AI Pro, when the Google CLI identifies it.
+- The menu and large widget group limits by Gemini and Claude / GPT. When both periods are available, the five-hour limit is on the left and the weekly limit is on the right.
+- Each period shows a countdown whenever Google provides its reset time, even at 100% remaining. If neither time is available, a single notice appears for the group and both percentages stay visible.
+
+**Upgrading**　On 2.1.1, check for updates in Settings. On 2.1.0 or earlier, quit the app and manually replace your existing copy with this download. Your preferences carry over.
+
+Build 75 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. The app is ad-hoc signed and has not been notarized by Apple. Verify the download source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.2/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.2/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.1](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.1)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/SHA256SUMS)
