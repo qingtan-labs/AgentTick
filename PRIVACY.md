@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.6. The previous release, AgentTick 2.1.5, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.5/PRIVACY.md).
+This notice covers AgentTick 2.1.7. The previous release, AgentTick 2.1.6, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.6/PRIVACY.md).
 
 ## Data the app reads
 
@@ -52,6 +52,8 @@ Scheduled update checks contact the public GitHub Releases API for `qingtan-labs
 On macOS 14+, native widgets ask the running menu-bar app for normalized data over `127.0.0.1:38429`. The server listens only on the local loopback interface and serves quota percentages, window durations, reset timestamps, last-update time, recognized membership labels, the latest seven Codex daily Token aggregates and the five numeric official summary metrics. It does not serve credentials, account identifiers, email addresses, prompts, conversation content, or raw Codex responses. Other programs running under the same Mac may reach this local endpoint, so these quota and Token aggregates should not be treated as secret data.
 
 The locally installed Codex component may communicate with OpenAI using the account already configured on the Mac in order to return current usage data. That communication is governed by the user's OpenAI agreement and settings.
+
+Choosing Install Antigravity CLI requests the macOS release manifest from Google's Antigravity updater on `run.app` and downloads the matching package from `storage.googleapis.com`. These requests use an ephemeral session without stored cookies or credentials. AgentTick checks the SHA-512 digest and Google Developer ID signature before installing `~/.local/bin/agy`. This optional installation leaves existing files and shell settings unchanged. Google sign-in takes place in the CLI.
 
 The locally installed Antigravity CLI may communicate with Google when querying quota. AgentTick shares normalized model quota data and a recognized plan name with its local widget extension.
 

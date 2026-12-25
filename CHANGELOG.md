@@ -1,5 +1,31 @@
 # Changelog
 
+## [AgentTick 2.1.7](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.7)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)
+
+### Antigravity 一键安装与额度同步
+
+- 在「设置 → 服务 → Antigravity → 管理」中可一键安装 Google 官方 CLI。AgentTick 会校验安装包及 Google 签名，保留已有安装和终端配置。首次使用如需登录，在终端运行 `~/.local/bin/agy login`。
+- 关闭 Antigravity 用量页后，点击刷新即可通过已登录的 CLI 查询，无需辅助功能权限。Google 返回具体重置时间时，菜单和组件会显示日期与时刻。没有提供时间的周期会标明「暂无重置时间」。
+- 修复部分客户端已授权且已打开「设置 → 用量」仍读不到额度的问题。用量页可读时仍优先使用该页面，「≈」表示页面给出的倒计时是估算值。优化了 CLI 启动较慢时的套餐识别。
+
+**升级**　2.1.1 及以上版本可在「设置 → 更新与关于」检查更新。2.1.0 或更早版本请先手动下载替换一次。原有偏好设置会保留。
+
+构建 80 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。AgentTick 使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Antigravity setup and quota refresh
+
+- Install the official Google CLI from Settings → Services → Antigravity → Manage. AgentTick verifies the package and Google signature and preserves existing installations and shell settings. If you need to sign in, run `~/.local/bin/agy login` in Terminal.
+- Close Usage in Antigravity and refresh AgentTick to use the signed-in CLI without Accessibility permission. The menu and widgets show each exact reset time Google returns and identify missing times.
+- Fixed an issue reading an authorized Usage panel in some client versions. An open, readable panel still takes priority. Its rounded countdowns are marked ≈. Plan detection now allows more time for a slow CLI startup.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 80 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. AgentTick is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.7/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.7/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.6](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.6)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/SHA256SUMS)

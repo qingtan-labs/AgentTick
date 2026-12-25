@@ -4,13 +4,15 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.6 for macOS
+## Download 2.1.7 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
 
 Menu bar colors match the dropdown. CX is teal, CL is terracotta and AG is blue. At 20% or less the bar turns orange, and at 10% or less it turns red. Refresh or ⌘R checks every enabled service.
+
+**Optional CLI installation**  Choose Settings → Services → Antigravity → Manage → Install Antigravity CLI. AgentTick downloads and verifies the Google package, installs it at `~/.local/bin/agy`, and leaves existing installations and shell settings alone. If sign-in is needed, run `~/.local/bin/agy login` in Terminal and refresh.
 
 **Antigravity without the CLI**  Leave Settings → Usage open in Antigravity (English or Simplified Chinese). Click Refresh in the AgentTick menu, choose Request Access and allow AgentTick in macOS Accessibility. If you chose Later, select Connect Antigravity Desktop. Reopen the menu or click Refresh after granting access.
 

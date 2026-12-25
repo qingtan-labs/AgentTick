@@ -4,13 +4,15 @@
 
 在 Mac 菜单栏同时查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。可以任选一到三个服务，使用环形或进度条展示额度，并查看数据源提供的每日 Token 用量。
 
-## 下载 Mac 版 2.1.6
+## 下载 Mac 版 2.1.7
 
-**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/SHA256SUMS)
+**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)
 
 支持 Apple 芯片和 Intel Mac，需要 macOS 12 或更高版本。原生桌面组件需要 macOS 14 或更高版本。
 
 菜单栏进度条与下拉菜单同色。CX 为青绿色，CL 为橙红色，AG 为蓝色。剩余 20% 及以下时显示橙色，10% 及以下显示红色。点击刷新或按 ⌘R 会检查所有已启用的服务。
+
+**可选安装 CLI**　在「设置 → 服务 → Antigravity → 管理」选择「一键安装 Antigravity CLI」。AgentTick 从 Google 下载并验证安装包，将程序装到 `~/.local/bin/agy`，保留已有安装和终端配置。首次使用如需登录，在终端运行 `~/.local/bin/agy login`，登录 Google 后刷新。
 
 **不装 CLI 查看 Antigravity 额度**　打开 Antigravity 的「设置 → 用量」（简体中文或英文），保持该页可见。在 AgentTick 菜单中点击刷新，选择「前往授权」，按 macOS 提示允许 AgentTick 访问辅助功能。选过「稍后」可点击「连接 Antigravity 客户端」。授权后重新打开菜单或点击刷新。
 
