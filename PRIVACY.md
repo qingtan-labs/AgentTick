@@ -1,12 +1,12 @@
 # Privacy
 
-This notice covers AgentTick 2.1.5. The previous release, AgentTick 2.1.4, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.4/PRIVACY.md).
+This notice covers AgentTick 2.1.6. The previous release, AgentTick 2.1.5, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.5/PRIVACY.md).
 
 ## Data the app reads
 
 **Optional Antigravity desktop access.** If Antigravity is running, choosing it in the menu bar or refreshing manually may show a one-time explanation. Request Access and Request Again ask macOS for permission. Show App and Open Settings selects the running app in Finder and opens Accessibility settings. If the settings page cannot open, AgentTick asks macOS to show the permission prompt instead. You control which copy has access. It remembers that you deferred or requested access on this Mac. Background sync does not prompt you.
 
-When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path.
+When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path. Without the CLI, AgentTick can retry the local panel up to three times after a permission grant or a manual refresh. Pausing sync or revoking access stops these retries.
 
 The app locates a Codex executable already installed on the Mac and requests the account rate-limit summary through the local `app-server` stdio interface. The response is normalized to usage percentages, reset timestamps, window durations, and an explicit plan label when available.
 

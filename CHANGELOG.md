@@ -1,5 +1,31 @@
 # Changelog
 
+## [AgentTick 2.1.6](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.6)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/SHA256SUMS)
+
+### 菜单栏配色和刷新
+
+- 菜单栏进度条与下拉菜单统一配色。Codex（CX）用青绿色，Claude（CL）用橙红色，Antigravity（AG）用蓝色。剩余额度不超过 20% 时变橙，降至 10% 及以下时变红。保留上次读数时，百分比变淡，进度条仍为连续实线。
+- 点击菜单里的刷新按钮或按 ⌘R，会检查所有已启用的服务，包括没有固定在菜单栏上的服务。后台正在同步时也可以刷新，重复点击不会叠加请求。
+- 只使用 Antigravity 客户端时，授权后或手动刷新时若用量页仍在加载，请保持「设置 → 用量」可见。AgentTick 会显示「即将自动重试」，最多再读取 3 次。读取成功、暂停同步或撤销授权后停止重试。
+
+**升级**　2.1.1 及以上版本可从「设置 → 更新与关于」检查更新。2.1.0 或更早版本需要手动下载替换一次。原有偏好设置会保留。
+
+构建 79 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。应用使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Menu bar colors and refresh
+
+- The bars match the dropdown. Codex (CX) uses teal, Claude (CL) terracotta and Antigravity (AG) blue. At 20% or less the bar turns orange. At 10% or less it turns red. A cached reading dims the number and keeps the bar solid.
+- Refresh or ⌘R in the menu checks all enabled services, including those hidden from the menu bar. A background check no longer blocks a manual refresh. Repeated clicks share the work in progress.
+- If you use Antigravity without the CLI and Usage is still loading after you grant access or refresh manually, keep Settings → Usage visible. AgentTick shows “Retrying soon” and retries up to three times. Retries stop on success, when you pause sync or when you revoke access.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 79 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. This build is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.6/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.6/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.5](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.5)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/SHA256SUMS)

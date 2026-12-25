@@ -4,17 +4,19 @@
 
 在 Mac 菜单栏同时查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。可以任选一到三个服务，使用环形或进度条展示额度，并查看数据源提供的每日 Token 用量。
 
-## 下载 Mac 版 2.1.5
+## 下载 Mac 版 2.1.6
 
-**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/SHA256SUMS)
+**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/AgentTick-2.1.6-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.6/SHA256SUMS)
 
 支持 Apple 芯片和 Intel Mac，需要 macOS 12 或更高版本。原生桌面组件需要 macOS 14 或更高版本。
+
+菜单栏进度条与下拉菜单同色。CX 为青绿色，CL 为橙红色，AG 为蓝色。剩余 20% 及以下时显示橙色，10% 及以下显示红色。点击刷新或按 ⌘R 会检查所有已启用的服务。
 
 **不装 CLI 查看 Antigravity 额度**　打开 Antigravity 的「设置 → 用量」（简体中文或英文），保持该页可见。在 AgentTick 菜单中点击刷新，选择「前往授权」，按 macOS 提示允许 AgentTick 访问辅助功能。选过「稍后」可点击「连接 Antigravity 客户端」。授权后重新打开菜单或点击刷新。
 
 如果开关已开，菜单仍显示「检查 Antigravity 授权」，点击该项，再选「定位应用并打开设置」。检查访达中选中的应用。若旧授权未生效，仅移除辅助功能中原来的 AgentTick 条目，再拖入当前安装的应用并开启权限。后台同步不会弹窗。
 
-两分钟内完成授权会自动刷新，之后可手动刷新。「≈」表示估算的倒计时。用量页不可用时，会尝试已登录的官方 CLI，再按保留期限显示旧数据。仅使用 CLI 无需开启辅助功能。建议两端使用同一账号。
+两分钟内完成授权会自动刷新，之后可重新打开菜单或手动刷新。没有安装 CLI 且用量页仍在加载时，请保持页面可见，AgentTick 会自动重试，最多 3 次。「≈」表示估算的倒计时。用量页不可用时，会尝试已登录的官方 CLI，再按保留期限显示旧数据。仅使用 CLI 无需开启辅助功能。建议两端使用同一账号。
 
 下拉菜单和大号组件按 Gemini、Claude / GPT 分组展示 Antigravity 的 5 小时和 7 天额度。Google 提供重置时间时，每个周期会单独显示倒计时。下拉菜单和中、大号组件还会显示已识别的套餐，例如 Google AI Pro。
 
