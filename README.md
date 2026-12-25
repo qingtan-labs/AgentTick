@@ -4,13 +4,15 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.4 for macOS
+## Download 2.1.5 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
 
-**Antigravity without the CLI**  Leave Settings → Usage open in Antigravity (English or Simplified Chinese). Click Refresh in the AgentTick menu, choose Request Access and allow AgentTick in macOS Accessibility. If you chose Later or denied access, use Connect Antigravity Desktop in the menu. Background sync never requests permission.
+**Antigravity without the CLI**  Leave Settings → Usage open in Antigravity (English or Simplified Chinese). Click Refresh in the AgentTick menu, choose Request Access and allow AgentTick in macOS Accessibility. If you chose Later, select Connect Antigravity Desktop. Reopen the menu or click Refresh after granting access.
+
+If the switch is on but the menu still shows Check Antigravity Access, choose it, then Show App and Open Settings. Verify the copy selected in Finder. If the existing permission did not take effect, remove only the old AgentTick entry from Accessibility, drag in the installed copy and enable it. Background sync never requests permission.
 
 AgentTick refreshes automatically if you grant access within two minutes. Otherwise click Refresh. The ≈ symbol marks estimated countdowns. When the panel is unavailable, AgentTick tries the signed-in official CLI, then falls back to retained data. CLI users can leave Accessibility off. Use the same account in both clients.
 

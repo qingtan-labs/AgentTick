@@ -1,10 +1,10 @@
 # Privacy
 
-This notice covers AgentTick 2.1.4. The previous release, AgentTick 2.1.3, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.3/PRIVACY.md).
+This notice covers AgentTick 2.1.5. The previous release, AgentTick 2.1.4, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.4/PRIVACY.md).
 
 ## Data the app reads
 
-**Optional Antigravity desktop access.** If Antigravity is running, choosing it in the menu bar or refreshing manually may show a one-time explanation. AgentTick requests macOS access only when you choose Request Access. It remembers that you deferred or requested access on this Mac. Background sync does not prompt you.
+**Optional Antigravity desktop access.** If Antigravity is running, choosing it in the menu bar or refreshing manually may show a one-time explanation. Request Access and Request Again ask macOS for permission. Show App and Open Settings selects the running app in Finder and opens Accessibility settings. If the settings page cannot open, AgentTick asks macOS to show the permission prompt instead. You control which copy has access. It remembers that you deferred or requested access on this Mac. Background sync does not prompt you.
 
 When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path.
 

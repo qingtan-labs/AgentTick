@@ -1,5 +1,41 @@
 # Changelog
 
+## [AgentTick 2.1.5](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.5)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/AgentTick-2.1.5-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.5/SHA256SUMS)
+
+### 改善 Antigravity 客户端额度读取
+
+AgentTick 可以直接读取 Antigravity 客户端的额度，CLI 仍为可选。新版能识别分开展示的剩余百分比和嵌套的模型组。未安装 CLI 时，菜单会区分授权未生效、未找到用量页和未识别到额度等情况。
+
+1. 在 Antigravity 打开「设置 → 用量」，保持百分比可见。支持简体中文和英文界面。
+2. 在 AgentTick 菜单中点击刷新。首次使用时点「前往授权」，在 macOS 辅助功能中允许 AgentTick。此前选过「稍后」可点「连接 Antigravity 客户端」。
+3. 如果开关已开，菜单仍显示「检查 Antigravity 授权」，点进去选择「定位应用并打开设置」。确认访达选中的是已安装的应用。若旧授权未生效，在辅助功能中仅移除原来的 AgentTick，再拖入选中的应用并开启权限。
+4. 授权后重新打开 AgentTick 菜单或点击刷新。即使超过两分钟，也能在打开菜单时检测到新授权。
+
+后台同步不会弹出授权请求。关闭用量页后，AgentTick 会尝试已登录的官方 CLI，再按保留期限显示旧数据。「≈」表示估算的倒计时。
+
+**升级**　2.1.1 及以上版本可从「设置 → 更新与关于」检查更新。2.1.0 或更早版本需要手动下载替换一次。原有偏好设置会保留。
+
+构建 78 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。应用使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### More reliable Antigravity desktop quota readings
+
+The CLI remains optional. AgentTick recognizes remaining percentages split across labels and nested model groups. Without the CLI, the menu now distinguishes missing access, a missing Usage panel and unrecognized quota values.
+
+1. Open Settings → Usage in Antigravity and keep the percentages visible. English and Simplified Chinese are supported.
+2. Click Refresh in the AgentTick menu. Choose Request Access and allow AgentTick in macOS Accessibility. If you chose Later, select Connect Antigravity Desktop.
+3. If the switch is on but Check Antigravity Access still appears, choose it, then Show App and Open Settings. Verify that Finder selected your installed copy. If the existing permission did not take effect, remove only the old AgentTick entry from Accessibility, drag in the selected copy and enable it.
+4. Reopen the AgentTick menu or click Refresh. Opening the menu detects newly granted access even after the two-minute wait has ended.
+
+Background sync never prompts. When the panel is closed, AgentTick tries the signed-in CLI, then falls back to retained data. The ≈ symbol marks estimated countdowns.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 78 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. This build is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.5/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.5/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.4](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.4)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/SHA256SUMS)
