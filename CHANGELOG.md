@@ -1,5 +1,37 @@
 # Changelog
 
+## [AgentTick 2.1.4](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.4)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/AgentTick-2.1.4-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.4/SHA256SUMS)
+
+### 直接从菜单连接 Antigravity
+
+不用再逐层查找 Mac 的授权入口。已安装 Antigravity 客户端时，可以按以下步骤查看额度。
+
+1. 在 Antigravity 打开「设置 → 用量」，保持该页打开。支持简体中文和英文界面。
+2. 在 AgentTick 菜单中点击刷新，或勾选 Antigravity。首次提示时点「前往授权」，按 macOS 提示允许 AgentTick 访问辅助功能。
+3. 两分钟内完成授权会自动刷新。若已选过「稍后」或拒绝授权，在菜单中点「连接 Antigravity 客户端」即可重试。
+
+后台同步不弹窗。仅使用已登录的官方 CLI 无需授权。用量页不可读时会尝试 CLI，再按保留期限显示旧数据。「≈」表示估算的倒计时。
+
+**升级**　2.1.1 及以上版本可从「设置 → 更新与关于」检查更新。2.1.0 或更早版本需要手动下载替换一次。原有偏好设置会保留。
+
+构建 77 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。应用使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Connect Antigravity from the menu
+
+1. Open Settings → Usage in Antigravity and keep the panel open. English and Simplified Chinese are supported.
+2. Click Refresh or select Antigravity in the AgentTick menu. Choose Request Access when prompted and allow AgentTick in macOS Accessibility.
+3. Allow access within two minutes for an automatic refresh. If you chose Later or declined, select Connect Antigravity Desktop in the menu to try again.
+
+Background sync never prompts. The signed-in official CLI works without Accessibility. When the panel is unavailable, AgentTick tries the CLI, then falls back to retained data. The ≈ symbol marks estimated countdowns.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 77 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. This build is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.4/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.4/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.3](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.3)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/AgentTick-2.1.3-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/AgentTick-2.1.3-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/SHA256SUMS)

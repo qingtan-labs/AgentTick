@@ -1,10 +1,12 @@
 # Privacy
 
-This notice covers AgentTick 2.1.3. The previous release, AgentTick 2.1.2, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.2/PRIVACY.md).
+This notice covers AgentTick 2.1.4. The previous release, AgentTick 2.1.3, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.3/PRIVACY.md).
 
 ## Data the app reads
 
-**Optional Antigravity desktop access.** When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path.
+**Optional Antigravity desktop access.** If Antigravity is running, choosing it in the menu bar or refreshing manually may show a one-time explanation. AgentTick requests macOS access only when you choose Request Access. It remembers that you deferred or requested access on this Mac. Background sync does not prompt you.
+
+When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path.
 
 The app locates a Codex executable already installed on the Mac and requests the account rate-limit summary through the local `app-server` stdio interface. The response is normalized to usage percentages, reset timestamps, window durations, and an explicit plan label when available.
 
