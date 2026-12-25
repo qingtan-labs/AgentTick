@@ -1,5 +1,39 @@
 # Changelog
 
+## [AgentTick 2.1.3](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.3)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/AgentTick-2.1.3-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/AgentTick-2.1.3-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.3/SHA256SUMS)
+
+### 从 Antigravity 客户端查看额度
+
+只安装了 Antigravity 桌面版，也可以查看套餐、模型组余量和重置倒计时。使用客户端读取时需保持用量页打开，支持简体中文和英文界面。
+
+1. 在 Mac「系统设置 → 隐私与安全性 → 辅助功能」中添加并允许 AgentTick。
+2. 打开 Antigravity 的「设置 → 用量」，保持该页打开。
+3. 点击 AgentTick 菜单中的刷新按钮。来源显示「Antigravity 客户端」即表示读取成功。
+
+客户端只显示取整后的时长，菜单和组件会用「≈」标明估算值。用量页不可用时，会尝试已登录的官方 CLI。已有 CLI 的用户可以继续使用，无需开启辅助功能。两个来源都不可用时，仍按保留期限显示旧数据和上次更新时间。
+
+**升级**　2.1.1 及以上版本可从「设置 → 更新与关于」检查更新。2.1.0 或更早版本需要手动下载替换一次。原有偏好设置会保留。
+
+构建 76 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。应用使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Read quota from Antigravity Desktop
+
+You can now check your plan, model-group quotas and reset countdowns without installing the CLI. The desktop reader supports the English and Simplified Chinese interfaces.
+
+1. On your Mac, add and allow AgentTick under System Settings → Privacy & Security → Accessibility.
+2. Open Settings → Usage in Antigravity and keep the panel open.
+3. Click Refresh in the AgentTick menu. Look for “Antigravity desktop” as the source.
+
+The menu and widgets mark estimates from rounded countdowns with ≈. When the panel is unavailable, AgentTick tries the signed-in official CLI. CLI users can leave Accessibility off. If both sources are unavailable, cached quota keeps its original observation time and follows your retention preference.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 76 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. This build is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.3/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.3/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.2](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.2)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/AgentTick-2.1.2-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.2/SHA256SUMS)

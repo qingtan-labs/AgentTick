@@ -1,8 +1,10 @@
 # Privacy
 
-This notice covers AgentTick 2.1.2. The previous release, AgentTick 2.1.1, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.1/PRIVACY.md).
+This notice covers AgentTick 2.1.3. The previous release, AgentTick 2.1.2, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.2/PRIVACY.md).
 
 ## Data the app reads
+
+**Optional Antigravity desktop access.** When Antigravity sync is enabled and you have granted AgentTick macOS Accessibility access, it can inspect the running Antigravity app’s accessibility tree to find Settings → Usage. macOS grants broad access. AgentTick limits its lookup to this client and uses the visible plan, model groups, remaining quota and approximate countdowns from its Usage panel. It does not automate clicks, copy conversations or retain raw interface text. You can revoke access in System Settings → Privacy & Security → Accessibility. An unavailable panel falls back to the existing CLI path.
 
 The app locates a Codex executable already installed on the Mac and requests the account rate-limit summary through the local `app-server` stdio interface. The response is normalized to usage percentages, reset timestamps, window durations, and an explicit plan label when available.
 
@@ -12,7 +14,7 @@ Pausing Claude quota sync stops new reads and prevents the status-line helper fr
 
 ## Data the app stores
 
-AgentTick automatically detects the separately installed Google Antigravity CLI, which supplies quota with `agy usage --json` and manages its own Google sign-in. You can pause sync under Settings → Services → Antigravity → Manage. The host saves model-group labels, reported percentages, reset times and the latest successful refresh in local preferences, including while sync is paused. It reads the documented `plan_tier` field with a session-only CLI configuration. The session sends no prompt and the app does not keep its terminal output or the other status fields. The host holds recognized plan names in memory and includes them in the widget snapshot, which the extension caches locally.
+When the desktop Usage panel cannot be read, AgentTick checks for the separately installed Google Antigravity CLI, which supplies quota with `agy usage --json` and manages its own Google sign-in. You can pause sync under Settings → Services → Antigravity → Manage. The host saves model-group labels, reported percentages, exact or estimated reset times and the latest successful refresh in local preferences, including while sync is paused. It reads the documented `plan_tier` field with a session-only CLI configuration. The session sends no prompt and the app does not keep its terminal output or the other status fields. The host holds recognized plan names in memory and includes them in the widget snapshot, which the extension caches locally.
 
 Codex membership labels come from the quota response. For Claude Desktop, the app compares the sample’s organization with the local profile in `~/.claude.json` and shows an available plan only when the organizations match and the profile is less than seven days old. The status-line input carries no plan. Account identifiers are compared in memory only.
 
