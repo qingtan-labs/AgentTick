@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.8. The previous release, AgentTick 2.1.7, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.7/PRIVACY.md).
+This notice covers AgentTick 2.1.9. The previous release, AgentTick 2.1.8, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.8/PRIVACY.md).
 
 ## Data the app reads
 

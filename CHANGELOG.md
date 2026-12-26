@@ -1,5 +1,31 @@
 # Changelog
 
+## [AgentTick 2.1.9](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.9)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/SHA256SUMS)
+
+### 减少后台刷新时的 CPU 和内存占用
+
+- 收起菜单后，AgentTick 暂停排版额度卡片。菜单栏数字照常更新，展开时会显示最新读数。
+- 多项自动查询同时到期时，命令行工具依次运行，减少瞬时内存占用。排在后面的查询可能稍晚完成。手动刷新和读取 Antigravity 用量页仍可立即发起。
+- 桌面组件跳过内容相同的倒计时画面，保留额度重置、数据过期和跨天更新。旁白会连续读出每个周期的余量和重置信息。
+
+**升级**　2.1.1 及以上版本可在「设置 → 更新与关于」检查更新。2.1.0 或更早版本请先手动下载替换一次。原有偏好设置会保留。
+
+构建 82 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。AgentTick 使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Lower CPU and memory use during background updates
+
+- AgentTick lays out the quota cards when you open the menu. The menu bar keeps updating while the menu is closed.
+- Scheduled command-line queries run one at a time to reduce peak memory use. A later query may finish a little later. Manual refresh requests and checks of the Antigravity Usage pane can still start immediately.
+- Desktop widgets skip duplicate countdown frames while keeping reset times, stale readings, retention deadlines and day changes up to date. VoiceOver reads the quota and reset details together for each period.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 82 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. AgentTick is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.9/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.9/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.8](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.8)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/SHA256SUMS)

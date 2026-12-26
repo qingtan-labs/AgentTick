@@ -4,11 +4,13 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.8 for macOS
+## Download 2.1.9 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
+
+**New in 2.1.9**  AgentTick defers menu layout, skips duplicate widget frames and staggers scheduled CLI queries to reduce peak memory use. Your settings and automatic refresh intervals stay the same.
 
 **Two Antigravity groups**  In `AG 84/0%`, Gemini has 84% left and Claude / GPT has reached one of its limits. Each group shows the lowest remaining percentage across its periods. Open Settings → General → Antigravity model groups to choose either group or both. This setting affects only the menu bar.
 
