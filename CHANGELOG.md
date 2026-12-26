@@ -1,5 +1,31 @@
 # Changelog
 
+## [AgentTick 2.1.8](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.8)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/SHA256SUMS)
+
+### 在菜单栏分开查看 Antigravity 两组额度
+
+- `AG 84/0%` 表示左侧 Gemini 最低剩余 84%，右侧 Claude / GPT 已有一个周期用尽。每组分别取各自周期中最低的余量，进度条独立显示。
+- 默认同时显示两组。打开「设置 → 通用 → Antigravity 模型组」，取消勾选 Claude / GPT 即可只看 Gemini。也可只选 Claude / GPT。选择立即生效，重启后保留。
+- 只有一组可用时，菜单栏自动收窄为一个百分比。单选时不会用另一组的额度替代。下拉菜单、桌面组件、低额度提醒和趋势仍保留完整数据。
+
+**升级**　2.1.1 及以上版本可在「设置 → 更新与关于」检查更新。2.1.0 或更早版本请先手动下载替换一次。原有偏好设置会保留。
+
+构建 81 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。AgentTick 使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Separate Antigravity quotas in the menu bar
+
+- In `AG 84/0%`, Gemini has 84% left and Claude / GPT has exhausted one of its limits. Each side shows the lowest remaining percentage across that group's quota periods, with its own progress bar.
+- Both groups appear by default. In Settings → General → Antigravity model groups, uncheck Claude / GPT to show only Gemini, or keep just Claude / GPT. The change applies immediately and persists after restart.
+- When only one group is available, the item shrinks to a single percentage. A pinned group never falls back to a different one. The dropdown, widgets, alerts and trends keep all groups.
+
+**Upgrading**　Check for updates in Settings on 2.1.1 or later. On 2.1.0 or earlier, manually replace your existing copy once. Your settings carry over.
+
+Build 81 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. AgentTick is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.8/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.8/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.7](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.7)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)

@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.7. The previous release, AgentTick 2.1.6, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.6/PRIVACY.md).
+This notice covers AgentTick 2.1.8. The previous release, AgentTick 2.1.7, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.7/PRIVACY.md).
 
 ## Data the app reads
 
@@ -15,6 +15,8 @@ AgentTick reads five-hour and seven-day quota samples from Claude Desktop’s lo
 Pausing Claude quota sync stops new reads and prevents the status-line helper from writing new samples. A previous observation can remain visible as old data for the selected retention period. To disconnect the optional helper, restore your previous `statusLine` command or remove the added setting in Claude Code.
 
 ## Data the app stores
+
+AgentTick saves your Antigravity menu bar group selection in local preferences. Choosing which groups to show does not change which quota data the app reads or what appears in widgets and alerts.
 
 When the desktop Usage panel cannot be read, AgentTick checks for the separately installed Google Antigravity CLI, which supplies quota with `agy usage --json` and manages its own Google sign-in. You can pause sync under Settings → Services → Antigravity → Manage. The host saves model-group labels, reported percentages, exact or estimated reset times and the latest successful refresh in local preferences, including while sync is paused. It reads the documented `plan_tier` field with a session-only CLI configuration. The session sends no prompt and the app does not keep its terminal output or the other status fields. The host holds recognized plan names in memory and includes them in the widget snapshot, which the extension caches locally.
 

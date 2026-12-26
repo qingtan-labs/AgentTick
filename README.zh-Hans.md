@@ -4,11 +4,13 @@
 
 在 Mac 菜单栏同时查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。可以任选一到三个服务，使用环形或进度条展示额度，并查看数据源提供的每日 Token 用量。
 
-## 下载 Mac 版 2.1.7
+## 下载 Mac 版 2.1.8
 
-**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)
+**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/SHA256SUMS)
 
 支持 Apple 芯片和 Intel Mac，需要 macOS 12 或更高版本。原生桌面组件需要 macOS 14 或更高版本。
+
+**Antigravity 双组显示**　`AG 84/0%` 表示 Gemini 最低剩余 84%，Claude / GPT 已有一个周期用尽。两组各自显示进度条。在「设置 → 通用 → Antigravity 模型组」可同时勾选两组，也可只看 Gemini 或 Claude / GPT。此设置仅影响菜单栏。
 
 菜单栏进度条与下拉菜单同色。CX 为青绿色，CL 为橙红色，AG 为蓝色。剩余 20% 及以下时显示橙色，10% 及以下显示红色。点击刷新或按 ⌘R 会检查所有已启用的服务。
 

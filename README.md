@@ -4,11 +4,13 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.7 for macOS
+## Download 2.1.8 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/AgentTick-2.1.7-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.7/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/AgentTick-2.1.8-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.8/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
+
+**Two Antigravity groups**  In `AG 84/0%`, Gemini has 84% left and Claude / GPT has reached one of its limits. Each group shows the lowest remaining percentage across its periods. Open Settings → General → Antigravity model groups to choose either group or both. This setting affects only the menu bar.
 
 Menu bar colors match the dropdown. CX is teal, CL is terracotta and AG is blue. At 20% or less the bar turns orange, and at 10% or less it turns red. Refresh or ⌘R checks every enabled service.
 
