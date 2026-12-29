@@ -1,5 +1,33 @@
 # Changelog
 
+## [AgentTick 2.1.10](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.10)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/SHA256SUMS)
+
+### macOS 默认自动更新并安装
+
+**这次如何升级**　使用 2.1.1 至 2.1.9 的用户，请在「设置 → 更新与关于」检查更新并确认安装一次。2.1.0 及更早版本请手动下载并替换应用。原先关闭自动检查的用户仍使用手动模式。
+
+- 升级后，AgentTick 运行时默认每 6 小时检查一次。发现新版后，等你关闭菜单和设置、趋势等窗口，再下载、校验、安装并重启 AgentTick。悬浮额度卡片可以保持显示。
+- 可在「设置 → 更新与关于 → 更新方式」改选「仅检查更新」或「手动更新」。主动点击检查时，下载前仍会请你确认。
+- 设置页显示上次检查和预计下次检查时间。网络失败后，重试间隔逐步延长至 15 分钟、1 小时和 6 小时。遇到服务器限流时可能稍晚重试。
+- 更新前核对发布清单、文件校验值和应用签名完整性。替换或启动失败时尝试恢复旧版。回滚后，同一构建不会再自动安装。
+
+构建 83 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。AgentTick 使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Automatic installation by default on macOS
+
+**Getting this update**　On 2.1.1–2.1.9, check for updates in Settings → Updates & About and approve this installation once. On 2.1.0 or earlier, download and replace the app manually. If you disabled automatic checks, manual mode stays on.
+
+- After upgrading, AgentTick checks every six hours by default while running. When its menus and windows close, it downloads, verifies and installs the update, then restarts itself. Floating quota cards can stay visible.
+- Choose check-only or manual updates in Settings → Updates & About → Update mode. Checks you start yourself always ask before downloading.
+- Settings shows the last check and the next scheduled check or retry. Network retries back off from 15 minutes to one hour, then six hours. Server rate limits can delay a retry.
+- AgentTick verifies the release manifest, checksums and signature integrity before installing. If replacement or launch fails, it tries to restore the previous app. A rolled-back build requires manual confirmation.
+
+Build 83 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. AgentTick is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.10/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.10/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.9](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.9)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/SHA256SUMS)

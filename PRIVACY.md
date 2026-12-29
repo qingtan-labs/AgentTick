@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.9. The previous release, AgentTick 2.1.8, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.8/PRIVACY.md).
+This notice covers AgentTick 2.1.10. The previous release, AgentTick 2.1.9, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.9/PRIVACY.md).
 
 ## Data the app reads
 
@@ -31,7 +31,7 @@ The following values are stored in the app's macOS UserDefaults domain:
 - the selected menu-bar and desktop-widget display modes;
 - the selected provider and any explicit pause or resume choice for Codex, Claude, and Antigravity quota sync;
 - the shared quota display retention setting. AgentTick keeps one normalized quota snapshot per service. The setting hides old automatic values after the selected period, three calendar months by default.
-- whether automatic update checks are enabled and the time of the last check.
+- the update mode, last successful check, retry timing, available version and build, and the target version and build of an attempted automatic installation.
 - up to 24 hours of normalized quota samples (provider, observed time, period, remaining percentage, reset time), in five-minute buckets. Antigravity samples include the model group with the lowest remaining quota for each period. This recording can be disabled or cleared independently;
 - low-quota notification preferences and per-window threshold deduplication state, including the model group for Antigravity. Notifications are off by default and require system authorization. No sound is requested.
 
@@ -49,7 +49,11 @@ AgentTick does not collect prompts or conversation history, look up subscription
 
 ## Network behavior
 
-Scheduled update checks contact the public GitHub Releases API for `qingtan-labs/AgentTick` at most once a day. You can also check on demand. When the release includes `update.json`, the check reads it to compare the build number as well as the version. Choosing Install downloads the release archive and `SHA256SUMS`. AgentTick verifies the published SHA-256, bundle identity, version and code-signing integrity before replacement. You can turn scheduled checks off in Settings.
+While running, AgentTick checks the public GitHub Releases API for `qingtan-labs/AgentTick` about every six hours and reads `update.json` when available. Failed requests may retry sooner. These requests identify the app and version. They do not include your quota data or provider credentials.
+
+Automatic installation is the default for new installations and upgrades with scheduled checks enabled. When AgentTick is idle it downloads the release ZIP and `SHA256SUMS` from GitHub. Before an automatic installation it checks the published archive digest, manifest, checksums, bundle identity, version, build, macOS compatibility and signature integrity. It restarts itself after installation.
+
+In Settings → Updates & About, choose check-only to approve each download or manual updates to disable scheduled checks. Previously disabled checks stay disabled. A check you start manually always asks before downloading an update.
 
 On macOS 14+, native widgets ask the running menu-bar app for normalized data over `127.0.0.1:38429`. The server listens only on the local loopback interface and serves quota percentages, window durations, reset timestamps, last-update time, recognized membership labels, the latest seven Codex daily Token aggregates and the five numeric official summary metrics. It does not serve credentials, account identifiers, email addresses, prompts, conversation content, or raw Codex responses. Other programs running under the same Mac may reach this local endpoint, so these quota and Token aggregates should not be treated as secret data.
 

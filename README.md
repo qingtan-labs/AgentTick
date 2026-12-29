@@ -4,13 +4,13 @@
 
 Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
 
-## Download 2.1.9 for macOS
+## Download 2.1.10 for macOS
 
-**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/AgentTick-2.1.9-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.9/SHA256SUMS)
+**[Download the Universal DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.dmg)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/SHA256SUMS)
 
 Apple silicon and Intel · macOS 12 or later · Native desktop widgets on macOS 14 or later.
 
-**New in 2.1.9**  AgentTick defers menu layout, skips duplicate widget frames and staggers scheduled CLI queries to reduce peak memory use. Your settings and automatic refresh intervals stay the same.
+**New in 2.1.10**  AgentTick checks every six hours by default. When idle, it downloads, verifies and installs new releases, then restarts itself. To approve each update or disable scheduled checks, choose Settings → Updates & About → Update mode. Previously disabled checks stay disabled.
 
 **Two Antigravity groups**  In `AG 84/0%`, Gemini has 84% left and Claude / GPT has reached one of its limits. Each group shows the lowest remaining percentage across its periods. Open Settings → General → Antigravity model groups to choose either group or both. This setting affects only the menu bar.
 
@@ -26,7 +26,7 @@ AgentTick refreshes automatically if you grant access within two minutes. Otherw
 
 The menu and large widget group Antigravity’s five-hour and weekly limits by Gemini and Claude / GPT. Each period has its own countdown when Google provides a reset time. The menu and medium and large widgets also show recognized plans such as Google AI Pro.
 
-On 2.1.1 or later, check for updates in Settings. **Upgrading from 2.1.0 or earlier requires one manual download.** Quit the old app, open the DMG and drag AgentTick into Applications to replace your existing copy. Your settings carry over.
+**Upgrading to 2.1.10**  On 2.1.1–2.1.9, check for updates in Settings → Updates & About and confirm this installation once. On 2.1.0 or earlier, quit the old app, download the DMG and drag AgentTick into Applications to replace the old version.
 
 This build is ad-hoc signed and has not been notarized by Apple. Verify the download and its checksum before opening.
 
