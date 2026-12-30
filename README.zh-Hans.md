@@ -4,13 +4,15 @@
 
 在 Mac 菜单栏同时查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。可以任选一到三个服务，使用环形或进度条展示额度，并查看数据源提供的每日 Token 用量。
 
-## 下载 Mac 版 2.1.10
+## 下载 Mac 版 2.1.11
 
-**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/SHA256SUMS)
+**[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.dmg)** · [ZIP 压缩包](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.zip) · [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/SHA256SUMS)
 
 支持 Apple 芯片和 Intel Mac，需要 macOS 12 或更高版本。原生桌面组件需要 macOS 14 或更高版本。
 
-**2.1.10 更新**　默认每 6 小时检查一次。在 AgentTick 空闲时自动下载、校验、安装并重启应用。可在「设置 → 更新与关于 → 更新方式」改为「仅检查更新」或「手动更新」。之前已关闭自动检查的用户仍使用手动模式。
+**2.1.11 更新**　下拉菜单中的倒计时与圆环对齐，桌面组件与菜单的百分比显示一致。「每日 Token」区分暂无记录和真实的零用量。修复刷新按钮提前恢复、启动时漏提醒，以及 Antigravity 切换数据源后重复提醒的问题。
+
+**自动更新**　默认每 6 小时检查一次。在 AgentTick 空闲时自动下载、校验、安装并重启应用。可在「设置 → 更新与关于 → 更新方式」改为「仅检查更新」或「手动更新」。之前已关闭自动检查的用户仍使用手动模式。
 
 **Antigravity 双组显示**　`AG 84/0%` 表示 Gemini 最低剩余 84%，Claude / GPT 已有一个周期用尽。两组各自显示进度条。在「设置 → 通用 → Antigravity 模型组」可同时勾选两组，也可只看 Gemini 或 Claude / GPT。此设置仅影响菜单栏。
 
@@ -26,7 +28,7 @@
 
 下拉菜单和大号组件按 Gemini、Claude / GPT 分组展示 Antigravity 的 5 小时和 7 天额度。Google 提供重置时间时，每个周期会单独显示倒计时。下拉菜单和中、大号组件还会显示已识别的套餐，例如 Google AI Pro。
 
-**升级到 2.1.10**　使用 2.1.1 至 2.1.9 的用户，请在「设置 → 更新与关于」检查更新并确认安装一次。2.1.0 及更早版本请退出旧版，下载 DMG，将 AgentTick 拖入「应用程序」并替换旧版。
+**升级到 2.1.11**　已在 2.1.10 开启自动安装的用户可等待下次自动更新。使用 2.1.1 至 2.1.9 的用户，请在「设置 → 更新与关于」检查更新并确认安装一次。2.1.0 及更早版本请退出旧版，下载 DMG，将 AgentTick 拖入「应用程序」并替换旧版。
 
 本版采用临时签名，尚未经过 Apple 公证。首次打开前请核对下载来源和校验值。
 

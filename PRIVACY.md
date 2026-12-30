@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.10. The previous release, AgentTick 2.1.9, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.9/PRIVACY.md).
+This notice covers AgentTick 2.1.11. The previous release, AgentTick 2.1.10, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.10/PRIVACY.md).
 
 ## Data the app reads
 
@@ -31,7 +31,7 @@ The following values are stored in the app's macOS UserDefaults domain:
 - the selected menu-bar and desktop-widget display modes;
 - the selected provider and any explicit pause or resume choice for Codex, Claude, and Antigravity quota sync;
 - the shared quota display retention setting. AgentTick keeps one normalized quota snapshot per service. The setting hides old automatic values after the selected period, three calendar months by default.
-- the update mode, last successful check, retry timing, available version and build, and the target version and build of an attempted automatic installation.
+- the update mode, last successful check, retry timing, available version and build, and the target version and build of the last installation attempt and whether it was confirmed manually.
 - up to 24 hours of normalized quota samples (provider, observed time, period, remaining percentage, reset time), in five-minute buckets. Antigravity samples include the model group with the lowest remaining quota for each period. This recording can be disabled or cleared independently;
 - low-quota notification preferences and per-window threshold deduplication state, including the model group for Antigravity. Notifications are off by default and require system authorization. No sound is requested.
 

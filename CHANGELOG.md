@@ -1,5 +1,39 @@
 # Changelog
 
+## [AgentTick 2.1.11](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.11)
+
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/SHA256SUMS)
+
+### macOS 额度显示、刷新与提醒改进
+
+**如何升级**　2.1.10 已开启「自动更新并安装」的用户，保持 AgentTick 运行即可。默认每 6 小时检查一次，发现新版后，关闭菜单和设置、趋势等窗口即可自动安装并重启 AgentTick。悬浮卡片可以保留。
+
+使用「仅检查更新」「手动更新」或 2.1.1 至 2.1.9 的用户，请在「设置 → 更新与关于」检查更新并确认安装。2.1.0 及更早版本请手动下载并替换应用。升级保留 2.1.10 的更新方式。更早版本若已关闭自动检查，仍保持手动更新，否则默认自动安装。
+
+- 5 小时和 7 天额度的倒计时、重置日期分别对齐各自的圆环。空卡片和服务设置更紧凑，保留已有的圆环或进度条选择。
+- 「每日 Token」区分正在加载、暂无数据和真实的 0。数值提示贴近对应柱子。在「趋势与用量」按 ⌘R 刷新，聚焦图表后用左右方向键查看数值。
+- 刷新按钮会等所有已启用的额度来源完成后再恢复。修复启动时可能漏发低额度提醒，以及 Antigravity 在客户端与 CLI 之间切换时重复提醒、趋势断开的问题。
+- 桌面组件与菜单统一百分比取整方式。无数据时不再显示「旧数据」，小号组件减少重复的倒计时刷新。
+- 自动安装后，下次成功检查更新时会重新显示检查时间表。若安装回滚，即使手动重试也失败，AgentTick 也会暂停自动安装这一构建。
+
+构建 84 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 及以上。AgentTick 使用临时签名，未经 Apple 公证，首次打开前请核对来源和校验值。
+
+### Clearer quotas and more reliable refreshes and alerts on macOS
+
+**Getting this update**　If automatic installation is enabled on 2.1.10, keep AgentTick running. It checks every six hours by default. Once an update is available, close the menu and any open AgentTick windows to let it install and restart. Floating cards can stay visible.
+
+If you use check-only or manual mode, or have 2.1.1–2.1.9, check for updates in Settings → Updates & About and confirm installation. On 2.1.0 or earlier, download and replace the app manually. Your 2.1.10 update mode carries over. Earlier versions switch to automatic installation unless you disabled automatic checks.
+
+- Each five-hour and weekly quota ring now has its own aligned countdown and reset date. Empty cards and service settings take up less space. Your choice of rings or bars is preserved.
+- Daily Tokens distinguishes loading, missing data and reported zeros. Values appear beside their bars. Press ⌘R to refresh Trends & Usage, or focus the chart and use the arrow keys to inspect values.
+- The refresh button stays busy until all enabled quota sources finish. Fixed missed low-quota alerts at startup and duplicate alerts or gaps in trends when Antigravity switches between the desktop app and CLI.
+- Widgets round percentages consistently with the menu. Empty quotas no longer show a stale label, and small widgets skip redundant countdown refreshes.
+- The next successful check after automatic installation shows the update schedule again. After a rollback, AgentTick skips automatic installation of the same build even if a manual retry fails.
+
+Build 84 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. AgentTick is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.11/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.11/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
 ## [AgentTick 2.1.10](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.10)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/AgentTick-2.1.10-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.10/SHA256SUMS)
