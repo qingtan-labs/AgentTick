@@ -1,5 +1,29 @@
 # Changelog
 
+## [Windows x64 预览版 · 0.1.9](https://github.com/qingtan-labs/AgentTick/releases/tag/windows-v0.1.9)
+
+**0.1.8 及更早版本需手动升级一次。** 先从系统托盘退出 AgentTick，再下载与当前安装类型相同的包。三种包均包含桌面应用，选一种即可。
+
+| 下载 | 升级方式 |
+| --- | --- |
+| [安装版 MSI](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-UserSetup.msi) | 推荐。双击覆盖当前用户的安装。以后默认每 6 小时检查，空闲时自动安装。 |
+| [便携版 ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Portable.zip) | 解压替换原目录。以后默认仅检查，下载后手动替换文件。 |
+| [Win + W 小组件 MSIX](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Widgets.msix) | 适用于 Windows 11 22H2 及以上，需 Windows Web Experience Pack 及 x64 Windows App Runtime 1.8。默认仅检查，按系统要求手动安装。 |
+
+三个包均未签名。安装前请对照 [SHA-256 校验值](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/SHA256SUMS.txt) 核对下载。未签名 MSIX 需要管理员权限，可能影响其他用户，请先阅读[微软安装说明](https://learn.microsoft.com/windows/msix/package/unsigned-package)。
+
+### 在哪里检查更新
+
+- 打开「设置 → 更新」或右键托盘图标，选择「检查更新」。Windows 独立判断版本，不会提示安装 Mac 版。
+- 安装版支持「自动安装」「仅检查」「手动」。自动安装会等待面板和菜单收起、手动额度草稿处理完毕，再核对下载和安装包信息。安装结束后重启应用。手动检查时由你确认安装。
+- 断网或限流后会推迟检查。安装失败会暂停同一版本的自动安装，仍可手动重试。未保存的手动额度可在编辑页放弃修改。
+
+[Windows 使用说明](https://qingtan-labs.github.io/AgentTick/?platform=windows#windows-updates) · [隐私说明](https://github.com/qingtan-labs/AgentTick/blob/windows-v0.1.9/PRIVACY.md)
+
+### Windows x64 preview
+
+Users on 0.1.8 or earlier need to exit AgentTick and upgrade manually once using the same package type. From 0.1.9, open **设置 → 更新** or right-click the tray icon to check for updates. The per-user MSI checks every six hours and installs when idle by default. Manual checks require confirmation. Portable ZIP and widget MSIX builds check for new versions but leave installation to you. The UI is in Simplified Chinese. All three packages are unsigned. Verify the SHA-256 checksums before installation.
+
 ## [AgentTick 2.1.11](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.11)
 
 [下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/AgentTick-2.1.11-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.11/SHA256SUMS)

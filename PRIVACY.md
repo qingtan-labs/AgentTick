@@ -1,6 +1,16 @@
 # Privacy
 
-This notice covers AgentTick 2.1.11. The previous release, AgentTick 2.1.10, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.10/PRIVACY.md).
+## Windows 0.1.9
+
+AgentTick reads quota information through supported local clients, caches and optional status-line input. Clients can contact their own providers. Preferences, quota snapshots, optional alerts and trend history, and update preferences and timing are stored under the current user's local AgentTick application data. The Windows widget edition can also store summary data for its widgets. AgentTick does not send quota, login or conversation data to GitHub.
+
+By default AgentTick requests public release metadata from GitHub every six hours while running. The per-user MSI can also download checksums and installer files from GitHub and its release asset servers. These services receive standard web request information including the IP address. Portable ZIP and MSIX users download updates manually. Choose 设置 → 更新 → 手动 to stop scheduled checks.
+
+Windows 版通过本机客户端、缓存和可选的状态栏输入读取额度。客户端可能自行联网。设置、额度快照、可选的提醒与趋势记录和更新状态保存在本机。启用 Windows 小组件时还会保存展示摘要。默认每 6 小时向 GitHub 查询公开版本信息，安装版还可下载安装包和校验文件。GitHub 及其下载服务会收到 IP 地址等常规网络请求信息。更新请求不会上传额度、登录凭据或聊天内容。选择「设置 → 更新 → 手动」可关闭定时检查。
+
+## macOS 2.1.11
+
+This section covers AgentTick for macOS 2.1.11. The previous release, AgentTick 2.1.10, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.10/PRIVACY.md).
 
 ## Data the app reads
 

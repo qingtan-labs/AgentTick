@@ -2,7 +2,13 @@
 
 [简体中文](README.zh-Hans.md) · [Website](https://qingtan-labs.github.io/AgentTick/) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
 
-Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar. Select one to three services, see reset times and review daily Token usage as reported by each supported source.
+Check your remaining Codex, Claude and Antigravity quotas from the Mac menu bar or Windows system tray.
+
+## Windows 0.1.9 · x64 preview
+
+**[MSI](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-UserSetup.msi)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Portable.zip) · [MSIX](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Widgets.msix) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/SHA256SUMS.txt)
+
+Exit 0.1.8 or earlier and upgrade manually once. The MSI checks every six hours by default and installs when idle. Portable and widget editions check only. Choose one package. All are unsigned. The interface is in Simplified Chinese. [Upgrade instructions](https://github.com/qingtan-labs/AgentTick/releases/tag/windows-v0.1.9)
 
 ## Download 2.1.11 for macOS
 

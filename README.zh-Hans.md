@@ -2,7 +2,13 @@
 
 [English](README.md) · [官网](https://qingtan-labs.github.io/AgentTick/) · [所有版本](https://github.com/qingtan-labs/AgentTick/releases)
 
-在 Mac 菜单栏同时查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。可以任选一到三个服务，使用环形或进度条展示额度，并查看数据源提供的每日 Token 用量。
+在 Mac 菜单栏或 Windows 系统托盘查看 Codex、Claude 和 Antigravity 的剩余额度与重置时间。
+
+## Windows 0.1.9 · x64 预览版
+
+**[MSI](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-UserSetup.msi)** · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Portable.zip) · [MSIX](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/AgentTick-0.1.9-win-x64-Widgets.msix) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/windows-v0.1.9/SHA256SUMS.txt)
+
+0.1.8 及更早版本请先退出应用，手动升级一次。安装版默认每 6 小时检查并在空闲时自动安装。便携版和小组件版默认仅检查。可在「设置 → 更新」调整。三个包均未签名，选一种安装即可。[查看升级说明](https://github.com/qingtan-labs/AgentTick/releases/tag/windows-v0.1.9)
 
 ## 下载 Mac 版 2.1.11
 
